@@ -60,5 +60,18 @@ body{
     flex-direction: column;
     gap: 10px;
     margin-bottom: 25px;
+}
+.answer-btn{
+    background-color: #f8f0e5;
+    color:#333;
+    border: 2px solid #eadbc8;
+    border-radius: 10px;
+    cursor: pointer;
     text-align: left;
+    transition: all 0.3 ease;
+}
+.answer-btn:hover{
+    background-color: #eadbc8;
+    border-color: #dac0ae;
+
 }
