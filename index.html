@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz</title>
+</head>
+<body>
+    <div class="container">
+        <div class="screen active" id="start-screen">
+            <h1>QUIZ TIME</h1>
+            <p>Start your quiz guyz</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+        <div class="screen" id="quiz-screen">
+            <div class="quiz-header">
+                <h2 id="question-text">
+                    Question!!!
+                </h2>
+                <div class="quiz-info">
+                    <p>
+                        Question <span id="current-question">cur</span> out of <span id="tot">end</span>
+                    </p> 
+                    <p>
+                        Score: <span id="score">000</span>
+                    </p>
+            </div>
+                </div>
+
+            <div class="answer-container" id="answer-container">
+                <!-- Answers will be here -->
+            </div>
+            <div class="progress-bar" id="progress-bar">
+
+            </div>
+        </div>
+
+
+        <div class="screen" id="result-screen">
+            <h1>Quiz Results</h1>
+            <div class="result-info" id="result-info">
+                <p>
+                    Your got <span id="final-score">0</span> out of <span id="max-score">5</span>
+                </p>
+                <div id="result-message">
+                    FUCK OFF!!!
+                </div>
+            </div>
+            <button id="restart-btn">RESTART</button>
+        </div>
+    </div>
+</body>
+</html>
